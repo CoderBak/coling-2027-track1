@@ -1,0 +1,208 @@
+{
+  "span_selection": {
+    "additional_revision": 654,
+    "draft": 672,
+    "from_brief": 625,
+    "grounded": 623,
+    "main_revision": 663,
+    "short_opening": 554
+  },
+  "span_train": {
+    "additional_revision": 11644,
+    "draft": 12000,
+    "from_brief": 11289,
+    "grounded": 11243,
+    "main_revision": 11729,
+    "short_opening": 10106
+  },
+  "train_by_language": {
+    "ar": {
+      "additional_revision": 1927,
+      "draft": 2000,
+      "from_brief": 1822,
+      "grounded": 1778,
+      "main_revision": 1927,
+      "short_opening": 1447
+    },
+    "de": {
+      "additional_revision": 1940,
+      "draft": 2000,
+      "from_brief": 1949,
+      "grounded": 1915,
+      "main_revision": 1966,
+      "short_opening": 1837
+    },
+    "en": {
+      "additional_revision": 1943,
+      "draft": 2000,
+      "from_brief": 1831,
+      "grounded": 1917,
+      "main_revision": 1946,
+      "short_opening": 1889
+    },
+    "fr": {
+      "additional_revision": 1953,
+      "draft": 2000,
+      "from_brief": 1934,
+      "grounded": 1894,
+      "main_revision": 1970,
+      "short_opening": 1677
+    },
+    "pt": {
+      "additional_revision": 1962,
+      "draft": 2000,
+      "from_brief": 1922,
+      "grounded": 1903,
+      "main_revision": 1979,
+      "short_opening": 1748
+    },
+    "zh": {
+      "additional_revision": 1919,
+      "draft": 2000,
+      "from_brief": 1831,
+      "grounded": 1836,
+      "main_revision": 1941,
+      "short_opening": 1508
+    }
+  },
+  "train_by_operation": {
+    "additional_revision": {
+      "iterative": 2957,
+      "local": 2914,
+      "polish": 1462,
+      "proof": 1362,
+      "rebuild": 1478,
+      "restyle": 1471
+    },
+    "draft": {
+      "original": 12000
+    },
+    "from_brief": {
+      "mirror": 11289
+    },
+    "grounded": {
+      "continue": 1573,
+      "digest": 3879,
+      "expand": 1924,
+      "explain": 3867
+    },
+    "main_revision": {
+      "cohesion": 1478,
+      "fluency": 2938,
+      "rebuild": 1462,
+      "restyle": 1469,
+      "rewrite": 2931,
+      "tighten": 1451
+    },
+    "short_opening": {
+      "continue": 10106
+    }
+  },
+  "train_derivatives_by_writer": {
+    "claude-haiku-4-5-20251001": {
+      "additional_revision": 225,
+      "from_brief": 187,
+      "grounded": 201,
+      "main_revision": 219,
+      "short_opening": 94
+    },
+    "claude-haiku-5-5": {
+      "additional_revision": 1042,
+      "from_brief": 1033,
+      "grounded": 1046,
+      "main_revision": 1059,
+      "short_opening": 1014
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "additional_revision": 1386,
+      "from_brief": 1380,
+      "grounded": 1357,
+      "main_revision": 1425,
+      "short_opening": 1360
+    },
+    "google/gemini-2.5-flash-lite": {
+      "additional_revision": 1427,
+      "from_brief": 1355,
+      "grounded": 1380,
+      "main_revision": 1415,
+      "short_opening": 1172
+    },
+    "google/gemma-3-27b-it": {
+      "additional_revision": 593,
+      "from_brief": 574,
+      "grounded": 578,
+      "main_revision": 593,
+      "short_opening": 481
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "additional_revision": 811,
+      "from_brief": 836,
+      "grounded": 822,
+      "main_revision": 862,
+      "short_opening": 800
+    },
+    "gpt-4o-2024-08-06": {
+      "additional_revision": 241,
+      "from_brief": 231,
+      "grounded": 241,
+      "main_revision": 232,
+      "short_opening": 235
+    },
+    "gpt-4o-mini-2024-07-18": {
+      "additional_revision": 1064,
+      "from_brief": 1046,
+      "grounded": 1037,
+      "main_revision": 1078,
+      "short_opening": 1038
+    },
+    "meta-llama/llama-3.1-8b-instruct": {
+      "additional_revision": 693,
+      "from_brief": 670,
+      "grounded": 639,
+      "main_revision": 704,
+      "short_opening": 500
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "additional_revision": 707,
+      "from_brief": 675,
+      "grounded": 668,
+      "main_revision": 704,
+      "short_opening": 462
+    },
+    "mistralai/mistral-small-3.2-24b-instruct": {
+      "additional_revision": 580,
+      "from_brief": 524,
+      "grounded": 567,
+      "main_revision": 571,
+      "short_opening": 529
+    },
+    "nvidia/nemotron-3.5-lightning": {
+      "additional_revision": 1029,
+      "from_brief": 969,
+      "grounded": 946,
+      "main_revision": 995,
+      "short_opening": 798
+    },
+    "qwen/qwen-2.5-72b-instruct": {
+      "additional_revision": 588,
+      "from_brief": 565,
+      "grounded": 545,
+      "main_revision": 587,
+      "short_opening": 521
+    },
+    "qwen/qwen3-32b": {
+      "additional_revision": 581,
+      "from_brief": 580,
+      "grounded": 560,
+      "main_revision": 590,
+      "short_opening": 511
+    },
+    "z-ai/glm-4.7-flash": {
+      "additional_revision": 677,
+      "from_brief": 664,
+      "grounded": 656,
+      "main_revision": 695,
+      "short_opening": 591
+    }
+  }
+}
