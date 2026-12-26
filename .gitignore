@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.safetensors
+weights/
+base/
+*.zip
+prediction*.json
+test*.json
+train*.json
